@@ -20,8 +20,9 @@ build/
 logfile
 *.log
 
-# 截图
+# 截图（docs/screenshots/ 允许上传）
 screenshots/
+!docs/screenshots/
 
 # 文档（只上传根目录 README.md + docs/ 目录）
 /*.md
