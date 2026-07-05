@@ -1,0 +1,52 @@
+# 敏感配置
+.env
+*.env
+
+# 浏览器数据
+.browser_data/
+
+# 下载的图片
+images/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# 日志
+logfile
+*.log
+
+# 截图
+screenshots/
+
+# 文档（只上传根目录 README.md + docs/ 目录）
+/*.md
+!README.md
+
+# 垃圾文件
+=10.0
+
+# 临时文件
+tmp_*.json
+*.tmp
+
+# Claude
+.claude/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 前端 node_modules
+frontend/node_modules/
+
+# PostgreSQL & SQL（不上传数据库文件）
+*.bak
+*.sql
+pgdata/
