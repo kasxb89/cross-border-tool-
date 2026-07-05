@@ -24,9 +24,10 @@ logfile
 screenshots/
 !docs/screenshots/
 
-# 文档（只上传根目录 README.md + docs/ 目录）
+# 文档（只上传根目录 README.md + CONTRIBUTING.md + docs/ 目录）
 /*.md
 !README.md
+!CONTRIBUTING.md
 
 # 垃圾文件
 =10.0
